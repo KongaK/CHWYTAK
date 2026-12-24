@@ -8,6 +8,9 @@ Celem projektu było zaprojektowanie mechanicznego chwytaka dwuszczękowego do c
 
 ### Pionek i założenia dotyczące chwytu
 
+![Uploading Zrzut ekranu 2026-12-24 o 16.47.47.png…]()
+
+
 Przyjęto chwyt obustronny. Szczęki mają wyprofilowane końcówki z wycięciami w kształcie V, które umożliwiają podparcie chwytanego przedmiotu po obu stronach.
 
 <!-- Uzupełnić zdjęcie pionka, jego rzeczywiste wymiary i założenia dotyczące chwytu. -->
