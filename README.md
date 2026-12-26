@@ -23,24 +23,60 @@ Wybrano schemat kinematyczny nr 9 ze slajdu 10 prezentacji. Zapewnia on symetryc
 
 ### Obliczenia analityczne i założenia projektowe
 
-Zastosowano serwomechanizm MG996R. Według [danych producenta](https://towerpro.com.tw/product/mg996R/) moment blokujący przy napięciu 6 V wynosi 11 kgf·cm, czyli około 1,079 N·m. Oszacowanie siły działającej na szczękę przedstawiono w punkcie 3.2.
+Zastosowano serwomechanizm MG996R. Według [danych producenta](https://towerpro.com.tw/product/mg996R/) jego moment blokujący przy napięciu 6 V wynosi 11 kgf·cm, czyli 1078,73 N·mm.
 
-Mechanizm zaprojektowano z uwzględnieniem wykonania części w technologii druku 3D i montażu za pomocą śrub, nakrętek i elementów dystansowych.
+Do oszacowania sił przyjęto przybliżone wymiary mechanizmu w położeniu odniesienia:
+
+| Parametr | Wartość |
+| --- | ---: |
+| Promień roboczy orczyka r | 8 mm |
+| Ramię cięgna względem osi szczęki a | 18 mm |
+| Ramię siły chwytu b | 42 mm |
+
+Graniczną siłę styczną na orczyku oszacowano ze wzoru:
+
+$$F = \frac{M}{r} = \frac{1078{,}73}{8} \approx 134{,}84\ \mathrm{N}$$
+
+Po uwzględnieniu geometrii cięgien i ramion szczęk oszacowano siłę chwytu jednej szczęki na około 38,53 N. Jest to wartość teoretyczna przy momencie blokującym serwa, a nie rzeczywista siła robocza. Szczegółowe obliczenia obciążenia przedstawiono w punkcie 3.2.
+
+Założenia konstrukcyjne:
+- symetryczne otwieranie i zamykanie obu szczęk,
+- profil szczęk w kształcie V, dopasowany do chwytania pionka,
+- prześwit 0,5 mm między cięgnami oraz między cięgnem a szczęką,
+- prześwit 0,4 mm między szczękami a wspornikami,
+- przygotowanie części do druku 3D z PLA i montażu za pomocą elementów złącznych.
+
+*Rys. Wymiary mechanizmu przyjęte do obliczeń.*
+<!-- Wstawić zrzut z Fusion z wymiarami r, a i b: <img src="WYMIARY_CHWYTAKA.png" width="700"> -->
 
 ### Model CAD
 
-Model złożeniowy wykonano w Autodesk Fusion. W jego skład wchodzą m.in.:
+Model złożeniowy wykonano w Autodesk Fusion. Główne elementy chwytaka:
 
-- suwak napędowy i prowadnica,
-- korbowód,
+- serwomechanizm z orczykiem,
+- korbowód, suwak napędowy i prowadnica,
 - szczęka górna i dolna,
 - cięgno górne i dolne,
-- wsporniki osi szczęk,
-- mocowanie prowadnicy do serwa,
-- serwomechanizm i orczyk,
-- elementy złączne.
+- wsporniki osi szczęk i mocowanie prowadnicy do serwa,
+- śruby, nakrętki i elementy dystansowe.
 
-<!-- Podłączyć końcowy plik Fusion, STEP, zdjęcie złożenia i rysunek z BOM po wgraniu plików. -->
+*Rys. Model złożeniowy chwytaka.*
+<!-- Wstawić zrzut gotowego modelu CAD w widoku izometrycznym: <img src="MODEL_CAD.png" width="700"> -->
+<!-- Dodać plik źródłowy Fusion po wgraniu go do repozytorium. -->
+
+### Rysunek złożeniowy
+
+Rysunek złożeniowy przedstawia sposób montażu chwytaka oraz rozmieszczenie poszczególnych elementów.
+
+*Rys. Rysunek złożeniowy chwytaka.*
+<!-- Wstawić zrzut rysunku złożeniowego: <img src="RYSUNEK_ZLOZENIOWY.png" width="900">. Dodać link do pełnego rysunku w PDF. -->
+
+### BOM – wykaz części
+
+Wykaz części zawiera oznaczenia, nazwy oraz liczby elementów potrzebnych do wykonania jednego chwytaka.
+
+*Rys. Tabela BOM z dokumentacji złożeniowej.*
+<!-- Wstawić zrzut tabeli BOM z Fusion: <img src="BOM.png" width="700"> -->
 
 ## 3. Analiza
 
