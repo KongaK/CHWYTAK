@@ -17,9 +17,7 @@ Przyjęto chwyt obustronny. Szczęki mają wyprofilowane końcówki z wycięciam
 
 ### Schemat kinematyczny
 
-Wybrano mechanizm korbowo-suwakowy połączony z dwiema szczękami za pomocą cięgien. Obrót orczyka serwomechanizmu powoduje przesunięcie suwaka w prowadnicy. Suwak poprzez cięgna wprawia szczęki w ruch obrotowy.
-
-`Serwo → orczyk → korbowód → suwak → cięgna → szczęki`
+Wybrano schemat kinematyczny nr 9 ze slajdu 10 prezentacji. Zapewnia on symetryczny ruch obu szczęk poprzez przesunięcie suwaka połączonego z nimi za pomocą cięgien.
 
 ## 2. Chwytak
 
