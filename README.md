@@ -89,9 +89,25 @@ Wykaz części (BOM) znajduje się po prawej stronie rysunku złożeniowego. Zaw
 
 ### 3.1. Analiza ruchu
 
-W modelu zastosowano połączenia obrotowe w przegubach mechanizmu oraz połączenie przesuwne pomiędzy suwakiem a prowadnicą. Połączenia nieruchomych elementów wykonano jako sztywne.
+W modelu zastosowano połączenia obrotowe w przegubach mechanizmu oraz połączenie przesuwne pomiędzy suwakiem a prowadnicą (`Suwak 17`). Połączenia nieruchomych elementów wykonano jako sztywne.
 
-<!-- Dodać zrzuty kluczowych pozycji chwytaka (otwarty, pośredni, zamknięty na pionku) z końcowego modelu. -->
+<img src="WIAZANIA%20.png" width="850">
+
+*Rys. Wiązania mechanizmu w Autodesk Fusion.*
+
+Ruchem chwytaka sterowano za pomocą połączenia obrotowego orczyka (`Obrót 20`). Sprawdzono dwa położenia dla kątów −50° i 15°, co odpowiada zakresowi obrotu 65° pomiędzy przedstawionymi położeniami.
+
+**Położenie −50° – szczęki rozwarte**
+
+<img src="POZYCJA%20-50%20STOPNI.png" width="850">
+
+**Położenie 15° – szczęki zbliżone do siebie**
+
+<img src="POZYCJA%2015%20STOPNI.png" width="850">
+
+Na zrzutach widać, że obrót orczyka powoduje przesunięcie suwaka, a następnie symetryczny ruch obu szczęk za pośrednictwem cięgien. Przedstawione położenia dotyczą symulacji ruchu mechanizmu bez modelu pionka.
+
+<!-- Opcjonalnie dodać zrzut chwytaka z pionkiem pomiędzy szczękami. -->
 
 ### 3.2. Analiza MES
 
@@ -161,7 +177,10 @@ W pierwszym badaniu naprężenie przekroczyło przyjętą granicę plastycznośc
 
 Wyniki odnoszą się do modelu materiałowego ABS i przyjętych warunków brzegowych. Nie potwierdzają bezpośrednio wytrzymałości części wydrukowanej z PLA.
 
-<!-- Podłączyć raporty PDF i zrzuty wyników z Fusion po wgraniu plików. -->
+#### Raporty z analizy MES
+
+- [Raport z badania 1 – obciążenie 0,963 MPa (PDF)](Raport%20z%20badania%201.pdf)
+- [Raport z badania 2 – obciążenie 0,250 MPa (PDF)](Raport%20z%20badania%202.pdf)
 
 ## 4. CAM
 
