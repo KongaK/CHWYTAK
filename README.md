@@ -62,6 +62,8 @@ Model złożeniowy wykonano w Autodesk Fusion. Główne elementy chwytaka:
 
 *Rys. Model złożeniowy chwytaka.*
 <img src="MODEL_CAD.png" width="700">
+
+
 <!-- Dodać plik źródłowy Fusion po wgraniu go do repozytorium. -->
 
 ### Rysunek złożeniowy
