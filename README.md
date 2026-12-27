@@ -13,7 +13,6 @@ Celem projektu było zaprojektowanie mechanicznego chwytaka dwuszczękowego do c
 
 Przyjęto chwyt obustronny. Szczęki mają wyprofilowane końcówki z wycięciami w kształcie V, które umożliwiają podparcie chwytanego przedmiotu po obu stronach.
 
-<!-- Uzupełnić zdjęcie pionka, jego rzeczywiste wymiary i założenia dotyczące chwytu. -->
 
 ### Schemat kinematyczny
 
@@ -48,7 +47,6 @@ Założenia konstrukcyjne:
 
 Wymiary gabarytowe z rysunku złożeniowego: długość 143,69 mm, szerokość 59,2 mm, wysokość 61,8 mm.
 
-<!-- Miejsce na zrzut z Fusion z wymiarami r, a i b: <img src="WYMIARY_CHWYTAKA.png" width="700"> -->
 
 ### Model CAD
 
@@ -75,7 +73,6 @@ Rysunek złożeniowy przedstawia widoki chwytaka, wymiary gabarytowe, oznaczenia
 
 [Rysunek złożeniowy (PDF)](Chwytak_rysunek_zlozeniowy.pdf)
 
-<!-- Opcjonalnie: <img src="RYSUNEK_ZLOZENIOWY.png" width="900"> -->
 
 ### BOM – wykaz części
 
@@ -83,7 +80,6 @@ Wykaz części (BOM) znajduje się po prawej stronie rysunku złożeniowego. Zaw
 
 [Wykaz części BOM (w rysunku złożeniowym PDF)](Chwytak_rysunek_zlozeniowy.pdf)
 
-<!-- Opcjonalnie: <img src="BOM.png" width="700"> -->
 
 ## 3. Analiza
 
@@ -107,7 +103,6 @@ Ruchem chwytaka sterowano za pomocą połączenia obrotowego orczyka (`Obrót 20
 
 Na zrzutach widać, że obrót orczyka powoduje przesunięcie suwaka, a następnie symetryczny ruch obu szczęk za pośrednictwem cięgien. Przedstawione położenia dotyczą symulacji ruchu mechanizmu bez modelu pionka.
 
-<!-- Opcjonalnie dodać zrzut chwytaka z pionkiem pomiędzy szczękami. -->
 
 ### 3.2. Analiza MES
 
@@ -182,29 +177,3 @@ W internetowym kalkulatorze zewnętrznego wykonawcy uzyskano wycenę wydruków w
 <img src="WYCENA_DRUKU.png" width="700">
 
 *Rys. Wycena zlecenia druku 3D – 27.12.2026.*
-
-## 5. Dokumentacja
-
-### Rysunki złożeniowe i wykonawcze
-
-<!-- Podłączyć PDF rysunku złożeniowego z BOM i PDF rysunków wykonawczych. -->
-
-### Zestawienie kosztów
-
-Orientacyjny koszt wykonania jednego chwytaka (PLA, zakładany zakup serwa i orczyka):
-
-| Pozycja | Koszt |
-| --- | ---: |
-| Części kupowane bez zapasu | 43,61 zł |
-| Zużyty filament | 5,16 zł |
-| Energia | 0,13 zł |
-| Eksploatacja drukarki | 3,17 zł |
-| **Razem bez robocizny** | **52,07 zł** |
-| Opcjonalna obsługa i montaż | 7,50 zł |
-| **Razem z robocizną** | **59,57 zł** |
-
-Koszty energii, eksploatacji i montażu przyjęto szacunkowo. Kalkulacja obejmuje części z listy zakupowej; nie uwzględnia niepotwierdzonych zamienników, dostawy i ewentualnych powtórek druku.
-
-<!-- Podłączyć arkusz kosztorysu oraz ewentualną instrukcję montażu po wgraniu plików. -->
-
-> Dokumentacja w trakcie uzupełniania – pliki źródłowe, przedstawienie ruchu, zdjęcie pionka i wycena zlecenia wydruku zostaną dodane po skompletowaniu.
