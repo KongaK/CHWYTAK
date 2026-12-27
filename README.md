@@ -140,27 +140,44 @@ W pierwszym badaniu przekroczono granicę plastyczności ABS. Przy mniejszym obc
 
 ### Przygotowanie do druku 3D
 
-Części wyeksportowano z Autodesk Fusion do plików STL, a następnie rozmieszczono na jednej płycie w programie Bambu Studio. Do oszacowania zużycia materiału wykorzystano profil PLA; wariant ABS przygotowano porównawczo.
+Części wyeksportowano z Autodesk Fusion do plików STL i rozmieszczono na jednej płycie w programie Bambu Studio. Do wykonania chwytaka wybrano PLA.
 
 | Parametr | Wartość |
 | --- | ---: |
 | Drukarka | Bambu Lab P1S |
+| Materiał | PLA |
 | Średnica dyszy | 0,4 mm |
 | Wysokość warstwy | 0,20 mm |
 | Liczba obrysów ściany | 4 |
 | Wypełnienie | 100%, prostoliniowe |
 | Brim | zewnętrzny, 5 mm |
 
-| Wynik cięcia | PLA | ABS |
-| --- | ---: | ---: |
-| Masa filamentu z podporami | 31,00 g | 25,21 g |
-| Długość filamentu | 10,39 m | 10,08 m |
-| Szacowany czas druku z przygotowaniem | 1 h 3 min 28 s | 1 h 4 min 53 s |
-| Koszt zużytego filamentu | 5,16 zł | 1,26 zł |
+<img src="CAD%20BAMBU%20WIDOK%20GORA.png" width="850">
 
-Dla wybranego PLA przyjęto cenę 49,90 zł za 300 g, zgodnie z kalkulacją kosztorysową. Koszt materiału obliczono jako 31/300 × 49,90 ≈ 5,16 zł. Czas i masa stanowią wyniki szacowania w slicerze, a nie pomiar rzeczywistego wydruku.
+*Rys. Rozmieszczenie części na płycie roboczej – widok z góry.*
 
-<!-- Dodać zrzuty z slicera oraz pliki STL i 3MF po wgraniu plików. -->
+<img src="CAD%20BAMBU%20WIDOK%20IZO.png" width="850">
+
+*Rys. Podgląd części po cięciu – widok izometryczny.*
+
+### Wyniki cięcia
+
+| Parametr | Wynik dla PLA |
+| --- | ---: |
+| Masa filamentu z podporami | 31,00 g |
+| Długość filamentu | 10,39 m |
+| Czas przygotowania | 6 min 14 s |
+| Czas drukowania modelu | 57 min 14 s |
+| Łączny szacowany czas | 1 h 3 min 28 s |
+| Szacowany koszt filamentu | 5,16 zł |
+
+<img src="WYNIKI%20CIECIA%20BAMBU.png" width="600">
+
+*Rys. Wyniki cięcia w Bambu Studio.*
+
+Koszt filamentu oszacowano na podstawie ceny 49,90 zł za 300 g PLA. Podane wartości dotyczą symulacji druku w slicerze, a nie rzeczywistego wydruku.
+
+<!-- Podłączyć pliki STL i projekt 3MF po wgraniu do repozytorium. -->
 
 ### Wycena zlecenia wydruku
 
