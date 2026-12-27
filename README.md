@@ -111,76 +111,30 @@ Na zrzutach widać, że obrót orczyka powoduje przesunięcie suwaka, a następn
 
 ### 3.2. Analiza MES
 
-Do analizy wybrano dolną szczękę (`06_szczeka_dolna`), ponieważ przenosi obciążenie od chwytanego przedmiotu oraz siły w przegubach. Obliczenia wykonano w module Symulacja programu Autodesk Fusion jako dwa badania naprężenia statycznego.
-
-#### Oszacowanie obciążenia
-
-Do uproszczonego oszacowania siły przyjęto:
-
-| Parametr | Wartość |
-| --- | ---: |
-| Moment blokujący serwa przy 6 V | 1078,73 N·mm |
-| Promień orczyka r | 8 mm |
-| Ramię cięgna a | 18 mm |
-| Ramię siły chwytu b | 42 mm |
-| cos α / sin α | 0,6 / 0,8 |
-
-Wartości geometryczne odpowiadają przybliżonemu położeniu odniesienia modelu STEP.
-
-Siłę na suwaku oszacowano, przyjmując idealne przeniesienie siły z orczyka:
-
-$$F_s \approx \frac{M}{r} = \frac{1078{,}73}{8} = 134{,}84\ \mathrm{N}$$
-
-Dla symetrycznego układu cięgien:
-
-$$F_c \approx \frac{F_s}{2\cos\alpha} = 112{,}37\ \mathrm{N}$$
-
-Z równowagi momentów jednej szczęki:
-
-$$F_{ch} \approx \frac{F_c\sin\alpha\cdot a}{b} = \frac{112{,}37\cdot0{,}8\cdot18}{42} \approx 38{,}53\ \mathrm{N}$$
-
-Obliczenie jest szacunkiem referencyjnym przy momencie blokującym, bez uwzględnienia tarcia i zmian przełożenia w całym zakresie ruchu. Nie jest to zmierzona siła robocza.
-
-Efektywne pole rzutu powierzchni chwytowych wynosi w przybliżeniu 40 mm² (dwie powierzchnie po 28,28 mm², nachylone pod kątem 45°). Ciśnienie obliczono ze wzoru:
-
-$$p = \frac{F}{A_{ef}}$$
-
-- Badanie 1: 38,53 N / 40 mm² ≈ **0,963 MPa** – przypadek referencyjny.
-- Badanie 2: 10 N / 40 mm² = **0,250 MPa** – przykładowe niższe obciążenie.
-
-Suma składowych reakcji osi Z w raporcie drugiego badania wynosi 13,333 − 23,333 = −10,000 N, co potwierdza wypadkowe obciążenie 10 N.
+Analizę naprężeń statycznych przeprowadzono w Autodesk Fusion dla dolnej szczęki chwytaka, ponieważ przenosi ona obciążenia od chwytanego przedmiotu i cięgien.
 
 #### Warunki symulacji
 
-| Parametr | Wartość |
-| --- | ---: |
-| Materiał | ABS |
-| Moduł Younga | 2240 MPa |
-| Współczynnik Poissona | 0,38 |
-| Granica plastyczności | 20 MPa |
-| Średni rozmiar elementu siatki | 1 mm |
-| Liczba elementów | 11 057 |
-| Liczba węzłów | 18 102 |
+Przyjęto materiał ABS o granicy plastyczności 20 MPa oraz siatkę o średnim rozmiarze elementu 1 mm. W dwóch otworach szczęki zastosowano wiązania typu Przypnij, a na powierzchniach chwytowych zadano ciśnienie.
 
-W dwóch otworach szczęki zastosowano wiązania typu Przypnij: zablokowano przemieszczenia promieniowe i osiowe, pozostawiając swobodę styczną. Na powierzchniach chwytowych zadano ciśnienie.
+Porównano dwa przypadki obciążenia: teoretyczną siłę chwytu oszacowaną na podstawie momentu blokującego serwa (38,53 N) oraz mniejsze obciążenie 10 N. Przy założonym efektywnym polu powierzchni 40 mm² odpowiadają one ciśnieniom podanym w tabeli.
 
 #### Wyniki
 
 | Parametr | Badanie 1 | Badanie 2 |
 | --- | ---: | ---: |
+| Siła [N] | 38,53 | 10 |
 | Ciśnienie [MPa] | 0,963 | 0,250 |
 | Maks. naprężenie von Misesa [MPa] | 33,195 | 8,618 |
 | Maks. przemieszczenie [mm] | 1,885 | 0,489 |
 | Min. współczynnik bezpieczeństwa | 0,603 | 2,321 |
 
-W pierwszym badaniu naprężenie przekroczyło przyjętą granicę plastyczności ABS. W drugim badaniu naprężenie było niższe od tej granicy, a minimalny współczynnik bezpieczeństwa wyniósł 2,321. Zmniejszenie obciążenia spowodowało spadek naprężeń i przemieszczeń o około 74%.
-
-Wyniki odnoszą się do modelu materiałowego ABS i przyjętych warunków brzegowych. Nie potwierdzają bezpośrednio wytrzymałości części wydrukowanej z PLA.
+W pierwszym badaniu przekroczono granicę plastyczności ABS. Przy mniejszym obciążeniu naprężenia nie przekroczyły granicy plastyczności, a minimalny współczynnik bezpieczeństwa wyniósł 2,321. Wyniki dotyczą przyjętego modelu materiałowego ABS, a nie rzeczywistej wytrzymałości wydruku z PLA.
 
 #### Raporty z analizy MES
 
-- [Raport z badania 1 – obciążenie 0,963 MPa (PDF)](Raport%20z%20badania%201.pdf)
-- [Raport z badania 2 – obciążenie 0,250 MPa (PDF)](Raport%20z%20badania%202.pdf)
+- [Raport z badania 1 (PDF)](Raport%20z%20badania%201.pdf)
+- [Raport z badania 2 (PDF)](Raport%20z%20badania%202.pdf)
 
 ## 4. CAM
 
