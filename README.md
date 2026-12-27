@@ -177,7 +177,11 @@ Koszt filamentu oszacowano na podstawie ceny 49,90 zł za 300 g PLA. Podane wart
 
 ### Wycena zlecenia wydruku
 
-<!-- Uzupełnić wycenę zewnętrznego wykonawcy. -->
+W internetowym kalkulatorze zewnętrznego wykonawcy uzyskano wycenę wydruków w wysokości **31,10 zł** (bez dostawy i rabatu za pierwsze zamówienie).
+
+<img src="WYCENA_DRUKU.webp" width="700">
+
+*Rys. Wycena zlecenia druku 3D – 27.12.2026.*
 
 ## 5. Dokumentacja
 
