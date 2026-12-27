@@ -170,7 +170,10 @@ Szacowany koszt filamentu - 5,16 zł
 
 Koszt filamentu oszacowano na podstawie ceny 49,90 zł za 300 g PLA. Podane wartości dotyczą symulacji druku w slicerze, a nie rzeczywistego wydruku.
 
-<!-- Podłączyć pliki STL i projekt 3MF po wgraniu do repozytorium. -->
+### Pliki wykonawcze CAM
+
+- [Pliki STL – 10 części do druku 3D](chwytak%20STL/)
+- [Projekt druku PLA w Bambu Studio (3MF)](chwytak%20STL/Cwytak_druk_3D_pla.3mf)
 
 ### Wycena zlecenia wydruku
 
