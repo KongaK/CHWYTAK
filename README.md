@@ -46,8 +46,9 @@ Założenia konstrukcyjne:
 - prześwit 0,4 mm między szczękami a wspornikami,
 - przygotowanie części do druku 3D z PLA i montażu za pomocą elementów złącznych.
 
-*Rys. Wymiary mechanizmu przyjęte do obliczeń.*
-<!-- Wstawić zrzut z Fusion z wymiarami r, a i b: <img src="WYMIARY_CHWYTAKA.png" width="700"> -->
+Wymiary gabarytowe z rysunku złożeniowego: długość 143,69 mm, szerokość 59,2 mm, wysokość 61,8 mm.
+
+<!-- Miejsce na zrzut z Fusion z wymiarami r, a i b: <img src="WYMIARY_CHWYTAKA.png" width="700"> -->
 
 ### Model CAD
 
@@ -60,25 +61,29 @@ Model złożeniowy wykonano w Autodesk Fusion. Główne elementy chwytaka:
 - wsporniki osi szczęk i mocowanie prowadnicy do serwa,
 - śruby, nakrętki i elementy dystansowe.
 
-*Rys. Model złożeniowy chwytaka.*
 <img src="MODEL_CAD.png" width="700">
 
+*Rys. Model złożeniowy chwytaka.*
 
-<!-- Dodać plik źródłowy Fusion po wgraniu go do repozytorium. -->
+Pliki modelu CAD:
+- [Model złożeniowy Autodesk Fusion (F3Z)](CHWYTAK%20MODEL%20F3Z.f3z)
+- [Model złożeniowy STEP](CHWYTAK%20MODEL%20STEP.step)
 
 ### Rysunek złożeniowy
 
-Rysunek złożeniowy przedstawia sposób montażu chwytaka oraz rozmieszczenie poszczególnych elementów.
+Rysunek złożeniowy w skali 1:2 przedstawia widoki chwytaka, wymiary gabarytowe, oznaczenia części oraz sposób ich montażu.
 
-*Rys. Rysunek złożeniowy chwytaka.*
-<!-- Wstawić zrzut rysunku złożeniowego: <img src="RYSUNEK_ZLOZENIOWY.png" width="900">. Dodać link do pełnego rysunku w PDF. -->
+[Rysunek złożeniowy (PDF)](Chwytak_rysunek_zlozeniowy.pdf)
+
+<!-- Opcjonalnie: <img src="RYSUNEK_ZLOZENIOWY.png" width="900"> -->
 
 ### BOM – wykaz części
 
-Wykaz części zawiera oznaczenia, nazwy oraz liczby elementów potrzebnych do wykonania jednego chwytaka.
+Wykaz części (BOM) znajduje się po prawej stronie rysunku złożeniowego. Zawiera numery pozycji, ilości oraz nazwy elementów, zgodnie z oznaczeniami na rysunku.
 
-*Rys. Tabela BOM z dokumentacji złożeniowej.*
-<!-- Wstawić zrzut tabeli BOM z Fusion: <img src="BOM.png" width="700"> -->
+[Wykaz części BOM (w rysunku złożeniowym PDF)](Chwytak_rysunek_zlozeniowy.pdf)
+
+<!-- Opcjonalnie: <img src="BOM.png" width="700"> -->
 
 ## 3. Analiza
 
