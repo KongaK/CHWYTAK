@@ -8,7 +8,7 @@ Celem projektu było zaprojektowanie mechanicznego chwytaka dwuszczękowego do c
 
 ### Pionek i założenia dotyczące chwytu
 
-<img src="PIONEK.png" width="300">
+<img src="SCREENSHOTY/PIONEK.png" width="300">
 
 
 Przyjęto chwyt obustronny. Szczęki mają wyprofilowane końcówki z wycięciami w kształcie V, które umożliwiają podparcie chwytanego przedmiotu po obu stronach.
@@ -59,7 +59,7 @@ Model złożeniowy wykonano w Autodesk Fusion. Główne elementy chwytaka:
 - wsporniki osi szczęk i mocowanie prowadnicy do serwa,
 - śruby, nakrętki i elementy dystansowe.
 
-<img src="MODEL_CAD.png" width="700">
+<img src="SCREENSHOTY/MODEL_CAD.png" width="700">
 
 *Rys. Model złożeniowy chwytaka.*
 
@@ -87,7 +87,7 @@ Wykaz części (BOM) znajduje się po prawej stronie rysunku złożeniowego. Zaw
 
 W modelu zastosowano połączenia obrotowe w przegubach mechanizmu oraz połączenie przesuwne pomiędzy suwakiem a prowadnicą (`Suwak 17`). Połączenia nieruchomych elementów wykonano jako sztywne.
 
-<img src="WIAZANIA%20.png" width="850">
+<img src="SCREENSHOTY/WIAZANIA%20.png" width="850">
 
 *Rys. Wiązania mechanizmu w Autodesk Fusion.*
 
@@ -95,11 +95,11 @@ Ruchem chwytaka sterowano za pomocą połączenia obrotowego orczyka (`Obrót 20
 
 **Położenie −50° – szczęki rozwarte**
 
-<img src="POZYCJA%20-50%20STOPNI.png" width="850">
+<img src="SCREENSHOTY/POZYCJA%20-50%20STOPNI.png" width="850">
 
 **Położenie 15° – szczęki zbliżone do siebie**
 
-<img src="POZYCJA%2015%20STOPNI.png" width="850">
+<img src="SCREENSHOTY/POZYCJA%2015%20STOPNI.png" width="850">
 
 Na zrzutach widać, że obrót orczyka powoduje przesunięcie suwaka, a następnie symetryczny ruch obu szczęk za pośrednictwem cięgien. Przedstawione położenia dotyczą symulacji ruchu mechanizmu bez modelu pionka.
 
@@ -147,11 +147,11 @@ Części wyeksportowano z Autodesk Fusion do plików STL i rozmieszczono na jedn
 | Wypełnienie | 100%, prostoliniowe |
 | Brim | zewnętrzny, 5 mm |
 
-<img src="CAD%20BAMBU%20WIDOK%20GORA.png" width="850">
+<img src="SCREENSHOTY/CAD%20BAMBU%20WIDOK%20GORA.png" width="850">
 
 *Rys. Rozmieszczenie części na płycie roboczej – widok z góry.*
 
-<img src="CAD%20BAMBU%20WIDOK%20IZO.png" width="850">
+<img src="SCREENSHOTY/CAD%20BAMBU%20WIDOK%20IZO.png" width="850">
 
 *Rys. Podgląd części po cięciu – widok izometryczny.*
 
@@ -159,7 +159,7 @@ Części wyeksportowano z Autodesk Fusion do plików STL i rozmieszczono na jedn
 
 Szacowany koszt filamentu - 5,16 zł
 
-<img src="WYNIKI%20CIECIA%20BAMBU.png" width="600">
+<img src="SCREENSHOTY/WYNIKI%20CIECIA%20BAMBU.png" width="600">
 
 *Rys. Wyniki cięcia w Bambu Studio.*
 
@@ -174,6 +174,6 @@ Koszt filamentu oszacowano na podstawie ceny 49,90 zł za 300 g PLA. Podane wart
 
 W internetowym kalkulatorze zewnętrznego wykonawcy uzyskano wycenę wydruków w wysokości **31,10 zł** (bez dostawy i rabatu za pierwsze zamówienie).
 
-<img src="WYCENA_DRUKU.png" width="700">
+<img src="SCREENSHOTY/WYCENA_DRUKU.png" width="700">
 
 *Rys. Wycena zlecenia druku 3D – 27.12.2026.*
