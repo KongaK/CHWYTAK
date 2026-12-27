@@ -162,8 +162,7 @@ Części wyeksportowano z Autodesk Fusion do plików STL i rozmieszczono na jedn
 
 ### Wyniki cięcia
 
-| Parametr | Wynik dla PLA |
-| Szacowany koszt filamentu | 5,16 zł |
+Szacowany koszt filamentu - 5,16 zł
 
 <img src="WYNIKI%20CIECIA%20BAMBU.png" width="600">
 
