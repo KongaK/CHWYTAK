@@ -71,7 +71,7 @@ Pliki modelu CAD:
 
 ### Rysunek złożeniowy
 
-Rysunek złożeniowy w skali 1:2 przedstawia widoki chwytaka, wymiary gabarytowe, oznaczenia części oraz sposób ich montażu.
+Rysunek złożeniowy przedstawia widoki chwytaka, wymiary gabarytowe, oznaczenia części oraz sposób ich montażu.
 
 [Rysunek złożeniowy (PDF)](Chwytak_rysunek_zlozeniowy.pdf)
 
