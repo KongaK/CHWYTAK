@@ -167,33 +167,3 @@ W internetowym kalkulatorze zewnętrznego wykonawcy uzyskano wycenę wydruków w
 <img src="SCREENSHOTY/WYCENA_DRUKU.png" width="700">
 
 *Rys. Wycena zlecenia druku 3D – 27.12.2026.*
-
-## 5. Dokumentacja
-
-### Rysunki techniczne
-
-- [Rysunek złożeniowy z BOM (PDF)](Chwytak_rysunek_zlozeniowy.pdf)
-- [Rysunki wykonawcze części (PDF)](Chwytak_rysunki_wykonawcze.pdf)
-
-### Proponowana kolejność montażu
-
-1. Zamocować prowadnicę do serwomechanizmu za pomocą elementu mocującego i umieścić w niej suwak.
-2. Zamontować wsporniki oraz szczęki, zapewniając swobodę obrotu w przegubach.
-3. Połączyć szczęki z suwakiem za pomocą cięgien, a suwak z orczykiem za pomocą korbowodu.
-4. Sprawdzić swobodę ruchu mechanizmu przed uruchomieniem serwomechanizmu.
-
-### Zestawienie kosztów
-
-| Pozycja | Koszt [zł] |
-| --- | ---: |
-| Elementy kupowane | 43,61 |
-| Filament PLA | 5,16 |
-| Energia elektryczna | 0,13 |
-| Eksploatacja drukarki | 3,17 |
-| **Razem bez montażu** | **52,07** |
-| Montaż (szacunkowo) | 7,50 |
-| **Razem z montażem** | **59,57** |
-
-Kosztorys opiera się na liście zakupowej i oszacowaniu kosztów druku własnego. Nie obejmuje dostawy ani ewentualnych dodatkowych elementów spoza tej listy.
-
-[Kosztorys chwytaka (XLSX)](Kosztorys_chwytaka_pr.xlsx)
