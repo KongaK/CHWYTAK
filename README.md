@@ -163,12 +163,6 @@ Części wyeksportowano z Autodesk Fusion do plików STL i rozmieszczono na jedn
 ### Wyniki cięcia
 
 | Parametr | Wynik dla PLA |
-| --- | ---: |
-| Masa filamentu z podporami | 31,00 g |
-| Długość filamentu | 10,39 m |
-| Czas przygotowania | 6 min 14 s |
-| Czas drukowania modelu | 57 min 14 s |
-| Łączny szacowany czas | 1 h 3 min 28 s |
 | Szacowany koszt filamentu | 5,16 zł |
 
 <img src="WYNIKI%20CIECIA%20BAMBU.png" width="600">
