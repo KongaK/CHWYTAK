@@ -10,13 +10,11 @@ Celem projektu było zaprojektowanie mechanicznego chwytaka dwuszczękowego do c
 
 <img src="SCREENSHOTY/PIONEK.png" width="300">
 
-
 Przyjęto chwyt obustronny. Szczęki mają wyprofilowane końcówki z wycięciami w kształcie V, które umożliwiają podparcie chwytanego przedmiotu po obu stronach.
-
 
 ### Schemat kinematyczny
 
-Wybrano schemat kinematyczny nr 9 ze slajdu 10 prezentacji. Zapewnia on symetryczny ruch obu szczęk poprzez przesunięcie suwaka połączonego z nimi za pomocą cięgien.
+Zrealizowany mechanizm jest zbliżony do schematu nr 8 ze slajdu 10 prezentacji. Oba cięgna łączą się z suwakiem we wspólnym przegubie, co umożliwia symetryczny ruch szczęk.
 
 ## 2. Chwytak
 
@@ -36,7 +34,11 @@ Graniczną siłę styczną na orczyku oszacowano ze wzoru:
 
 $$F = \frac{M}{r} = \frac{1078{,}73}{8} \approx 134{,}84\ \mathrm{N}$$
 
-Po uwzględnieniu geometrii cięgien i ramion szczęk oszacowano siłę chwytu jednej szczęki na około 38,53 N. Jest to wartość teoretyczna przy momencie blokującym serwa, a nie rzeczywista siła robocza. Szczegółowe obliczenia obciążenia przedstawiono w punkcie 3.2.
+Przy uproszczonym przeniesieniu siły z orczyka na suwak oraz przyjęciu cos α = 0,6 i sin α = 0,8 dla kąta cięgna oszacowano siłę chwytu jednej szczęki:
+
+$$F_{ch} = \frac{F}{2\cos\alpha}\cdot\frac{a\sin\alpha}{b} \approx 38{,}53\ \mathrm{N}$$
+
+Jest to wartość teoretyczna przy momencie blokującym serwa, przyjęta do pierwszego badania MES.
 
 Założenia konstrukcyjne:
 - symetryczne otwieranie i zamykanie obu szczęk,
@@ -46,7 +48,6 @@ Założenia konstrukcyjne:
 - przygotowanie części do druku 3D z PLA i montażu za pomocą elementów złącznych.
 
 Wymiary gabarytowe z rysunku złożeniowego: długość 143,69 mm, szerokość 59,2 mm, wysokość 61,8 mm.
-
 
 ### Model CAD
 
@@ -67,19 +68,11 @@ Pliki modelu CAD:
 - [Model złożeniowy Autodesk Fusion (F3Z)](CHWYTAK%20MODEL%20F3Z.f3z)
 - [Model złożeniowy STEP](CHWYTAK%20MODEL%20STEP.step)
 
-### Rysunek złożeniowy
+### Rysunek złożeniowy i BOM
 
-Rysunek złożeniowy przedstawia widoki chwytaka, wymiary gabarytowe, oznaczenia części oraz sposób ich montażu.
+Rysunek złożeniowy zawiera widoki chwytaka, wymiary gabarytowe, oznaczenia elementów oraz wykaz części (BOM) z numerami pozycji i ilościami.
 
-[Rysunek złożeniowy (PDF)](Chwytak_rysunek_zlozeniowy.pdf)
-
-
-### BOM – wykaz części
-
-Wykaz części (BOM) znajduje się po prawej stronie rysunku złożeniowego. Zawiera numery pozycji, ilości oraz nazwy elementów, zgodnie z oznaczeniami na rysunku.
-
-[Wykaz części BOM (w rysunku złożeniowym PDF)](Chwytak_rysunek_zlozeniowy.pdf)
-
+[Rysunek złożeniowy z BOM (PDF)](Chwytak_rysunek_zlozeniowy.pdf)
 
 ## 3. Analiza
 
@@ -102,7 +95,6 @@ Ruchem chwytaka sterowano za pomocą połączenia obrotowego orczyka (`Obrót 20
 <img src="SCREENSHOTY/POZYCJA%2015%20STOPNI.png" width="850">
 
 Na zrzutach widać, że obrót orczyka powoduje przesunięcie suwaka, a następnie symetryczny ruch obu szczęk za pośrednictwem cięgien. Przedstawione położenia dotyczą symulacji ruchu mechanizmu bez modelu pionka.
-
 
 ### 3.2. Analiza MES
 
@@ -157,13 +149,11 @@ Części wyeksportowano z Autodesk Fusion do plików STL i rozmieszczono na jedn
 
 ### Wyniki cięcia
 
-Szacowany koszt filamentu - 5,16 zł
+Według Bambu Studio komplet części wymaga 31,00 g filamentu (łącznie z podporami), a szacowany czas druku wynosi 1 h 3 min. Przy cenie 49,90 zł za 300 g PLA koszt filamentu wynosi **5,16 zł**.
 
 <img src="SCREENSHOTY/WYNIKI%20CIECIA%20BAMBU.png" width="600">
 
 *Rys. Wyniki cięcia w Bambu Studio.*
-
-Koszt filamentu oszacowano na podstawie ceny 49,90 zł za 300 g PLA. Podane wartości dotyczą symulacji druku w slicerze, a nie rzeczywistego wydruku.
 
 ### Pliki wykonawcze CAM
 
@@ -177,3 +167,33 @@ W internetowym kalkulatorze zewnętrznego wykonawcy uzyskano wycenę wydruków w
 <img src="SCREENSHOTY/WYCENA_DRUKU.png" width="700">
 
 *Rys. Wycena zlecenia druku 3D – 27.12.2026.*
+
+## 5. Dokumentacja
+
+### Rysunki techniczne
+
+- [Rysunek złożeniowy z BOM (PDF)](Chwytak_rysunek_zlozeniowy.pdf)
+- [Rysunki wykonawcze części (PDF)](Chwytak_rysunki_wykonawcze.pdf)
+
+### Proponowana kolejność montażu
+
+1. Zamocować prowadnicę do serwomechanizmu za pomocą elementu mocującego i umieścić w niej suwak.
+2. Zamontować wsporniki oraz szczęki, zapewniając swobodę obrotu w przegubach.
+3. Połączyć szczęki z suwakiem za pomocą cięgien, a suwak z orczykiem za pomocą korbowodu.
+4. Sprawdzić swobodę ruchu mechanizmu przed uruchomieniem serwomechanizmu.
+
+### Zestawienie kosztów
+
+| Pozycja | Koszt [zł] |
+| --- | ---: |
+| Elementy kupowane | 43,61 |
+| Filament PLA | 5,16 |
+| Energia elektryczna | 0,13 |
+| Eksploatacja drukarki | 3,17 |
+| **Razem bez montażu** | **52,07** |
+| Montaż (szacunkowo) | 7,50 |
+| **Razem z montażem** | **59,57** |
+
+Kosztorys opiera się na liście zakupowej i oszacowaniu kosztów druku własnego. Nie obejmuje dostawy ani ewentualnych dodatkowych elementów spoza tej listy.
+
+[Kosztorys chwytaka (XLSX)](Kosztorys_chwytaka_pr.xlsx)
